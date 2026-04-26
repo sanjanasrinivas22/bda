@@ -1,0 +1,5 @@
+hi this is sanjnaa Srinivas im gonna chumma save some files 
+val streamDF = spark.readStream.format("socket").option("host","127.0.0.1").option("port",9999).load()
+
+
+val streamDF = spark.readStream.format("socket").option("host","127.0.0.1").option("port",9999).load()val q = streamDF.writeStream.format("console").outputMode("append").start()
